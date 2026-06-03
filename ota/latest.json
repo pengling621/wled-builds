@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.0",
   "@mode": "optional,forced",
   "mode": "forced",
   "notes": "支持油漆桶、画笔、颜色组合\n支持远程自定义OTA",
