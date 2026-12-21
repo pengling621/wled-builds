@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.2",
   "@mode": "optional,forced",
   "mode": "forced",
   "notes": "修改功率限制\n整体功率下降至92%",
